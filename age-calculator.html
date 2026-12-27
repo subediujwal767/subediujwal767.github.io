@@ -413,128 +413,37 @@
       font-weight: 700;
     }
 
-  /* ===== RESPONSIVE FOOTER ===== */
-
-footer {
-    width: 100%;
-    padding: 25px 15px;
-    box-sizing: border-box;
-}
-
-.footer-inner {
-    max-width: 1200px;
-    margin: auto;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    text-align: center;
-}
-
-/* Social icons appear first */
-.footer-right {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 18px;
-    order: 1;
-}
-
-/* Copyright and links */
-.footer-left {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 9px;
-    order: 2;
-    text-align: center;
-}
-
-/* Copyright */
-.footer-left span:first-child {
-    order: 1;
-}
-
-/* Terms */
-.footer-left a[href*="terms"] {
-    order: 2;
-}
-
-/* Privacy */
-.footer-left a[href*="privacy"] {
-    order: 3;
-}
-
-/* Hide separator */
-.footer-left span:nth-child(2) {
-    display: none;
-}
-
-/* Social icon styling */
-.footer-icon {
-    width: 38px;
-    height: 38px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 50%;
-    transition: 0.3s ease;
-}
-
-.footer-icon svg {
-    width: 20px;
-    height: 20px;
-}
-
-.footer-icon:hover {
-    transform: translateY(-4px);
-}
-
-/* Tablet */
-@media (max-width: 900px) {
-    footer {
-        padding: 24px 15px;
+   /* FULL-WIDTH BREAKOUT FOOTER SYSTEM */
+    footer { 
+      width: 100vw; position: relative; left: 50%; right: 50%; margin-left: -50vw; margin-right: -50vw;
+      background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      border-top: 1px solid #e2e8f0; padding: 40px 0; margin-top: 100px;
     }
+    .footer-inner { max-width: 1200px; margin: 0 auto; padding: 0 40px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; }
+    .footer-left { color: #64748b; font-size: 0.95rem; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 400; }
+    .footer-left a { color: #dc2626; text-decoration: none; font-weight: 600; transition: color 0.2s ease; }
+    .footer-left a:hover { text-decoration: underline; color: #991b1b; }
+    .footer-right { display: flex; gap: 15px; }
+    .footer-icon { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; color: white; transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+    .footer-icon:hover { transform: translateY(-4px) scale(1.05); }
+    .footer-icon.fb { background: #1877f2; box-shadow: 0 8px 20px rgba(24, 119, 242, 0.2); }
+    .footer-icon.yt { background: #ff0000; box-shadow: 0 8px 20px rgba(255, 0, 0, 0.2); }
 
-    .footer-inner {
-        gap: 13px;
+    /* HIGH END ECO RESPONSIVE SYSTEM MEDIA BREAKPOINTS */
+    @media (max-width: 968px) {
+      .hero-container { grid-template-columns: 1fr; gap: 40px; margin-top: 110px; padding: 0 24px; text-align: center; }
+      .hero-image-block { order: -1; }
+      .pro-pic-square { width: 250px; border-radius: 24px; }
+      h2::after { left: 50%; transform: translateX(-50%); }
+      section { padding: 35px 24px; margin: 30px 16px; border-radius: 24px; }
+      .footer-inner { padding: 0 24px; }
     }
-}
-
-/* Mobile */
-@media (max-width: 600px) {
-    footer {
-        padding: 22px 12px;
+    @media (max-width: 600px) {
+      .top-right-auth { top: 20px; right: 20px; gap: 10px; }
+      .footer-inner { flex-direction: column-reverse; text-align: center; gap: 24px; }
+      .footer-left { flex-direction: column; gap: 8px; }
+      .footer-left span:nth-of-type(2) { display: none; }
     }
-
-    .footer-inner {
-        width: 100%;
-        gap: 12px;
-    }
-
-    .footer-right {
-        gap: 20px;
-    }
-
-    .footer-left {
-        gap: 10px;
-        font-size: 14px;
-    }
-}
-
-/* Small mobile */
-@media (max-width: 360px) {
-    .footer-left {
-        font-size: 12px;
-    }
-
-    .footer-icon {
-        width: 34px;
-        height: 34px;
-    }
-}
   </style>
 </head>
 <body>
