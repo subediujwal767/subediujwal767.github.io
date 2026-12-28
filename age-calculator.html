@@ -413,7 +413,298 @@
       font-weight: 700;
     }
 
-   /* FULL-WIDTH BREAKOUT FOOTER SYSTEM */
+   
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Free Age Calculator AD & Nepali BS | Calculate Your Exact Age</title>
+
+  <meta name="description" content="Calculate your exact age using the English AD and Nepali BS calendars. Find your age in years, months and days with this free online age calculator.">
+
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Ujwal Subedi">
+  <meta name="theme-color" content="#ffffff">
+
+  <link rel="canonical" href="https://subediujwal767.github.io/age-calculator.html">
+  <link rel="icon" href="pro.png" type="image/png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Free English AD & Nepali BS Age Calculator">
+  <meta property="og:description" content="Calculate your age in English and Nepali calendars with this free online age calculator.">
+  <meta property="og:url" content="https://subediujwal767.github.io/age-calculator.html">
+  <meta property="og:site_name" content="Ujwal Web Development & Creation">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="English AD & Nepali BS Age Calculator">
+  <meta name="twitter:description" content="Calculate your exact age using AD and Nepali BS dates.">
+
+  <!-- Google AdSense: keep your existing publisher ID -->
+  <script async
+    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2333822171566185"
+    crossorigin="anonymous"></script>
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "English AD and Nepali BS Age Calculator",
+    "url": "https://subediujwal767.github.io/age-calculator.html",
+    "description": "A free online age calculator for calculating age using English AD and Nepali BS dates.",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript",
+    "inLanguage": ["en", "ne"],
+    "author": {
+      "@type": "Person",
+      "name": "Ujwal Subedi",
+      "url": "https://subediujwal767.github.io/"
+    }
+  }
+  </script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f5f7fb;
+      color: #172033;
+      line-height: 1.7;
+    }
+
+    a {
+      color: #1769d2;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .site-header {
+      background: #fff;
+      border-bottom: 1px solid #e5eaf1;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .nav-container {
+      max-width: 1100px;
+      margin: auto;
+      min-height: 68px;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .brand-logo {
+      color: #172033;
+      font-size: 19px;
+      font-weight: 800;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 35px auto;
+      padding: 0 18px;
+    }
+
+    .hero {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .hero h1 {
+      font-size: clamp(27px, 5vw, 42px);
+      line-height: 1.25;
+      margin-bottom: 12px;
+      color: #14213d;
+    }
+
+    .hero p {
+      color: #64748b;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .calculator-card,
+    .article-card {
+      background: #fff;
+      border: 1px solid #e5eaf1;
+      border-radius: 16px;
+      padding: 26px;
+      margin-bottom: 25px;
+      box-shadow: 0 8px 30px rgba(15, 23, 42, 0.04);
+    }
+
+    .calculator-card h2,
+    .article-card h2 {
+      font-size: 23px;
+      margin-bottom: 12px;
+      color: #14213d;
+    }
+
+    .section-description {
+      color: #64748b;
+      margin-bottom: 22px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 17px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    label {
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    input,
+    select {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #cbd5e1;
+      border-radius: 9px;
+      font-size: 15px;
+      background: #fff;
+      color: #172033;
+      outline: none;
+    }
+
+    input:focus,
+    select:focus {
+      border-color: #1769d2;
+      box-shadow: 0 0 0 3px rgba(23, 105, 210, 0.12);
+    }
+
+    .button-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 22px;
+    }
+
+    button {
+      border: none;
+      border-radius: 9px;
+      padding: 13px 22px;
+      background: #1769d2;
+      color: white;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #1055ae;
+    }
+
+    button.secondary {
+      background: #e8eef7;
+      color: #172033;
+    }
+
+    button.secondary:hover {
+      background: #dce5f1;
+    }
+
+    .result {
+      display: none;
+      margin-top: 23px;
+      padding: 20px;
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 12px;
+    }
+
+    .result h3 {
+      margin-bottom: 10px;
+      color: #174a91;
+    }
+
+    .age-number {
+      font-size: clamp(22px, 5vw, 30px);
+      font-weight: 800;
+      color: #1769d2;
+      margin: 8px 0;
+    }
+
+    .result p {
+      margin: 5px 0;
+    }
+
+    .error {
+      color: #b42318;
+      font-weight: 700;
+      margin-top: 14px;
+      display: none;
+    }
+
+    .article-card p {
+      margin: 12px 0;
+      color: #475569;
+    }
+
+    .article-card h3 {
+      margin-top: 22px;
+      color: #172033;
+      font-size: 19px;
+    }
+
+    .article-card ul {
+      margin: 12px 0 12px 22px;
+      color: #475569;
+    }
+
+    .article-card li {
+      margin-bottom: 7px;
+    }
+
+    .info-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 18px 0;
+    }
+
+    .info-table th,
+    .info-table td {
+      border: 1px solid #e2e8f0;
+      padding: 11px;
+      text-align: left;
+    }
+
+    .info-table th {
+      background: #f1f5f9;
+    }
+
+/* FULL-WIDTH BREAKOUT FOOTER SYSTEM */
     footer { 
       width: 100vw; position: relative; left: 50%; right: 50%; margin-left: -50vw; margin-right: -50vw;
       background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
@@ -444,6 +735,524 @@
       .footer-left { flex-direction: column; gap: 8px; }
       .footer-left span:nth-of-type(2) { display: none; }
     }
+  </style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="nav-container">
+    <a href="index.html" class="brand-logo">
+      Ujwal Web Development & Creation
+    </a>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <h1>Free English AD & Nepali BS Age Calculator</h1>
+    <p>
+      Calculate your age easily using your date of birth.
+      Find your age in years, months and days with our free online calculator.
+    </p>
+  </section>
+
+  <!-- English AD calculator -->
+  <section class="calculator-card" aria-labelledby="ad-heading">
+    <h2 id="ad-heading">English Age Calculator (AD)</h2>
+
+    <p class="section-description">
+      Enter your date of birth in the English Gregorian calendar.
+    </p>
+
+    <div class="form-grid">
+      <div class="field">
+        <label for="birthDate">Date of Birth</label>
+        <input type="date" id="birthDate">
+      </div>
+
+      <div class="field">
+        <label for="todayDate">Calculate Age On</label>
+        <input type="date" id="todayDate">
+      </div>
+    </div>
+
+    <div class="button-row">
+      <button type="button" onclick="calculateAD()">Calculate Age</button>
+      <button type="button" class="secondary" onclick="resetAD()">Reset</button>
+    </div>
+
+    <p class="error" id="adError" role="alert"></p>
+
+    <div class="result" id="adResult" aria-live="polite">
+      <h3>Your Age</h3>
+      <div class="age-number" id="adAge"></div>
+      <p id="adExtra"></p>
+      <p id="adBirthday"></p>
+    </div>
+  </section>
+
+  <!-- Nepali BS calculator -->
+  <section class="calculator-card" aria-labelledby="bs-heading">
+    <h2 id="bs-heading">Nepali Age Calculator (BS)</h2>
+
+    <p class="section-description">
+      Select your Nepali Bikram Sambat date of birth and enter the
+      current Nepali date to calculate your age.
+    </p>
+
+    <div class="form-grid">
+      <div class="field">
+        <label for="bsBirthYear">Birth Year (BS)</label>
+        <input type="number" id="bsBirthYear" min="1900" max="2200"
+          placeholder="Example: 2060">
+      </div>
+
+      <div class="field">
+        <label for="bsBirthMonth">Birth Month</label>
+        <select id="bsBirthMonth">
+          <option value="">Select Month</option>
+          <option value="1">Baisakh</option>
+          <option value="2">Jestha</option>
+          <option value="3">Ashadh</option>
+          <option value="4">Shrawan</option>
+          <option value="5">Bhadra</option>
+          <option value="6">Ashwin</option>
+          <option value="7">Kartik</option>
+          <option value="8">Mangsir</option>
+          <option value="9">Poush</option>
+          <option value="10">Magh</option>
+          <option value="11">Falgun</option>
+          <option value="12">Chaitra</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="bsBirthDay">Birth Day</label>
+        <input type="number" id="bsBirthDay" min="1" max="32"
+          placeholder="Example: 15">
+      </div>
+
+      <div class="field">
+        <label for="bsCurrentYear">Current Year (BS)</label>
+        <input type="number" id="bsCurrentYear" min="1900" max="2200"
+          placeholder="Example: 2083">
+      </div>
+
+      <div class="field">
+        <label for="bsCurrentMonth">Current Month</label>
+        <select id="bsCurrentMonth">
+          <option value="">Select Month</option>
+          <option value="1">Baisakh</option>
+          <option value="2">Jestha</option>
+          <option value="3">Ashadh</option>
+          <option value="4">Shrawan</option>
+          <option value="5">Bhadra</option>
+          <option value="6">Ashwin</option>
+          <option value="7">Kartik</option>
+          <option value="8">Mangsir</option>
+          <option value="9">Poush</option>
+          <option value="10">Magh</option>
+          <option value="11">Falgun</option>
+          <option value="12">Chaitra</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="bsCurrentDay">Current Day</label>
+        <input type="number" id="bsCurrentDay" min="1" max="32"
+          placeholder="Example: 10">
+      </div>
+    </div>
+
+    <div class="button-row">
+      <button type="button" onclick="calculateBS()">Calculate BS Age</button>
+      <button type="button" class="secondary" onclick="resetBS()">Reset</button>
+    </div>
+
+    <p class="error" id="bsError" role="alert"></p>
+
+    <div class="result" id="bsResult" aria-live="polite">
+      <h3>Your Nepali Calendar Age</h3>
+      <div class="age-number" id="bsAge"></div>
+      <p id="bsExtra"></p>
+    </div>
+
+    <p class="section-description">
+      Note: This BS calculator uses the month-length values entered below.
+      Check the calendar dates against a reliable Nepali calendar before
+      relying on the result.
+    </p>
+  </section>
+
+  <!-- Educational article -->
+  <article class="article-card">
+    <h2>What Is an Age Calculator?</h2>
+
+    <p>
+      An age calculator is an online tool that calculates the difference
+      between a person's date of birth and a selected date. It displays
+      the result in years, months and days.
+    </p>
+
+    <p>
+      This calculator provides separate options for the English Gregorian
+      calendar (AD) and the Nepali Bikram Sambat calendar (BS).
+    </p>
+
+    <h3>What Is the English AD Calendar?</h3>
+
+    <p>
+      The Gregorian calendar is the internationally used civil calendar.
+      It has 12 months and normally contains 365 days in a year.
+      A leap year contains 366 days.
+    </p>
+
+    <h3>What Is the Nepali BS Calendar?</h3>
+
+    <p>
+      Bikram Sambat (BS) is the official calendar used in Nepal.
+      It has 12 months, including Baisakh, Jestha, Ashadh, Shrawan,
+      Bhadra, Ashwin, Kartik, Mangsir, Poush, Magh, Falgun and Chaitra.
+      The lengths of Nepali months vary from year to year.
+    </p>
+
+    <h3>How to Calculate Your Age</h3>
+
+    <ul>
+      <li>Choose the English AD or Nepali BS calculator.</li>
+      <li>Enter your correct date of birth.</li>
+      <li>Enter the date on which you want to calculate your age.</li>
+      <li>Click the Calculate button.</li>
+      <li>Your age will appear in years, months and days.</li>
+    </ul>
+
+    <h3>AD and BS Calendar Comparison</h3>
+
+    <table class="info-table">
+      <thead>
+        <tr>
+          <th>Feature</th>
+          <th>English AD</th>
+          <th>Nepali BS</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Calendar name</td>
+          <td>Gregorian</td>
+          <td>Bikram Sambat</td>
+        </tr>
+        <tr>
+          <td>Number of months</td>
+          <td>12</td>
+          <td>12</td>
+        </tr>
+        <tr>
+          <td>Used in</td>
+          <td>Internationally</td>
+          <td>Nepal</td>
+        </tr>
+        <tr>
+          <td>Month lengths</td>
+          <td>Mostly fixed</td>
+          <td>Vary by year</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>Frequently Asked Questions</h3>
+
+    <h3>1. Is this age calculator free?</h3>
+    <p>
+      Yes. You can use this online age calculator without paying.
+    </p>
+
+    <h3>2. Can I calculate my age in Nepali BS?</h3>
+    <p>
+      Yes. The BS calculator allows you to enter your Nepali birth date
+      and current date.
+    </p>
+
+    <h3>3. What does AD mean?</h3>
+    <p>
+      AD means Anno Domini and is used with the Gregorian calendar.
+    </p>
+
+    <h3>4. What does BS mean?</h3>
+    <p>
+      BS means Bikram Sambat, the calendar officially used in Nepal.
+    </p>
+
+    <h3>5. Does the calculator need an internet connection?</h3>
+    <p>
+      After the webpage has loaded, the calculator calculations run
+      directly in your browser using JavaScript.
+    </p>
+  </article>
+
+  <section class="article-card" aria-labelledby="more-tools">
+    <h2 id="more-tools">Explore More Resources</h2>
+    <p>
+      Explore more information and useful resources from Ujwal Web
+      Development & Creation.
+    </p>
+    <ul>
+      <li><a href="index.html">Visit the homepage</a></li>
+      <li><a href="about.html">About Ujwal Subedi</a></li>
+      <li><a href="privacy.html">Read our Privacy Policy</a></li>
+      <li><a href="terms.html">Read our Terms and Conditions</a></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+    <div class="footer-inner">
+        <div class="footer-left">
+            <span>© 2026 Ujwal web development & creation</span>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">terms & condition</a>
+        </div>
+        <div class="footer-right">
+            <!-- Facebook Link -->
+            <a href="https://www.facebook.com/Mr.ujwalsubedi" target="_blank" class="footer-icon fb" aria-label="Facebook">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                    <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z"/>
+                </svg>
+            </a>
+            <!-- YouTube Link -->
+            <a href="https://www.youtube.com/@Mr.ujwalsubedi" target="_blank" class="footer-icon yt" aria-label="YouTube">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                    <path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.517 3.545 12 3.545 12 3.545s-7.516 0-9.387.507a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.871.507 9.386.507 9.386.507s7.517 0 9.387-.507a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                </svg>
+            </a>
+        </div>
+    </div>
+</footer>
+
+<script>
+  // Current date
+  const now = new Date();
+  const todayString =
+    now.getFullYear() + "-" +
+    String(now.getMonth() + 1).padStart(2, "0") + "-" +
+    String(now.getDate()).padStart(2, "0");
+
+  document.getElementById("todayDate").value = todayString;
+  document.getElementById("copyrightYear").textContent =
+    now.getFullYear();
+
+  // AD age calculator
+  function calculateAD() {
+    const birthValue = document.getElementById("birthDate").value;
+    const currentValue = document.getElementById("todayDate").value;
+    const error = document.getElementById("adError");
+    const result = document.getElementById("adResult");
+
+    error.style.display = "none";
+    result.style.display = "none";
+
+    if (!birthValue || !currentValue) {
+      showError(error, "Please enter both dates.");
+      return;
+    }
+
+    const birth = parseDate(birthValue);
+    const current = parseDate(currentValue);
+
+    if (birth > current) {
+      showError(error, "Birth date cannot be later than the selected date.");
+      return;
+    }
+
+    let years = current.getFullYear() - birth.getFullYear();
+    let months = current.getMonth() - birth.getMonth();
+    let days = current.getDate() - birth.getDate();
+
+    if (days < 0) {
+      months--;
+      const previousMonthDays = new Date(
+        current.getFullYear(),
+        current.getMonth(),
+        0
+      ).getDate();
+      days += previousMonthDays;
+    }
+
+    if (months < 0) {
+      years--;
+      months += 12;
+    }
+
+    const totalDays = Math.floor(
+      (current.getTime() - birth.getTime()) / 86400000
+    );
+
+    document.getElementById("adAge").textContent =
+      years + " Years, " + months + " Months, " + days + " Days";
+
+    document.getElementById("adExtra").textContent =
+      "Total days lived: " + totalDays.toLocaleString();
+
+    const nextBirthday = new Date(
+      current.getFullYear(),
+      birth.getMonth(),
+      birth.getDate()
+    );
+
+    if (nextBirthday < current ||
+        nextBirthday.getTime() === current.getTime()) {
+      nextBirthday.setFullYear(current.getFullYear() + 1);
+    }
+
+    const daysUntilBirthday = Math.ceil(
+      (nextBirthday - current) / 86400000
+    );
+
+    document.getElementById("adBirthday").textContent =
+      "Days until next birthday: " + daysUntilBirthday;
+
+    result.style.display = "block";
+  }
+
+  function resetAD() {
+    document.getElementById("birthDate").value = "";
+    document.getElementById("todayDate").value = todayString;
+    document.getElementById("adResult").style.display = "none";
+    document.getElementById("adError").style.display = "none";
+  }
+
+  function parseDate(value) {
+    const parts = value.split("-").map(Number);
+    return new Date(parts[0], parts[1] - 1, parts[2]);
+  }
+
+  function showError(element, message) {
+    element.textContent = message;
+    element.style.display = "block";
+  }
+
+  // BS month lengths.
+  // These are illustrative values, not an authoritative calendar dataset.
+  // Replace them with verified month lengths for each supported BS year.
+  const bsMonthLengths = {
+    2080: [31, 32, 31, 32, 31, 30, 30, 30, 29, 30, 29, 31],
+    2081: [31, 32, 31, 32, 31, 30, 30, 30, 29, 30, 29, 31],
+    2082: [31, 32, 31, 32, 31, 30, 30, 30, 29, 30, 29, 31],
+    2083: [31, 32, 31, 32, 31, 30, 30, 30, 29, 30, 29, 31]
+  };
+
+  function calculateBSDays(year, month, day) {
+    const lengths = bsMonthLengths[year];
+
+    if (!lengths) {
+      return null;
+    }
+
+    if (month < 1 || month > 12 ||
+        day < 1 || day > lengths[month - 1]) {
+      return null;
+    }
+
+    let total = day - 1;
+
+    for (let i = 0; i < month - 1; i++) {
+      total += lengths[i];
+    }
+
+    return total;
+  }
+
+  function calculateBS() {
+    const by = Number(document.getElementById("bsBirthYear").value);
+    const bm = Number(document.getElementById("bsBirthMonth").value);
+    const bd = Number(document.getElementById("bsBirthDay").value);
+
+    const cy = Number(document.getElementById("bsCurrentYear").value);
+    const cm = Number(document.getElementById("bsCurrentMonth").value);
+    const cd = Number(document.getElementById("bsCurrentDay").value);
+
+    const error = document.getElementById("bsError");
+    const result = document.getElementById("bsResult");
+
+    error.style.display = "none";
+    result.style.display = "none";
+
+    if (!by || !bm || !bd || !cy || !cm || !cd) {
+      showError(error, "Please fill in all BS date fields.");
+      return;
+    }
+
+    const birthTotal = calculateBSDays(by, bm, bd);
+    const currentTotal = calculateBSDays(cy, cm, cd);
+
+    if (birthTotal === null || currentTotal === null) {
+      showError(
+        error,
+        "The selected BS year is not available in this sample dataset, or the date is invalid."
+      );
+      return;
+    }
+
+    if (cy < by || (cy === by && currentTotal < birthTotal)) {
+      showError(error, "Birth date cannot be later than the current date.");
+      return;
+    }
+
+    let years = cy - by;
+    let months = cm - bm;
+    let days = cd - bd;
+
+    if (days < 0) {
+      months--;
+      const previousMonth = cm === 1 ? 12 : cm - 1;
+      const previousYear = cm === 1 ? cy - 1 : cy;
+      const lengths = bsMonthLengths[previousYear];
+
+      if (!lengths) {
+        showError(error, "The previous BS month is not available in this dataset.");
+        return;
+      }
+
+      days += lengths[previousMonth - 1];
+    }
+
+    if (months < 0) {
+      years--;
+      months += 12;
+    }
+
+    document.getElementById("bsAge").textContent =
+      years + " Years, " + months + " Months, " + days + " Days";
+
+    document.getElementById("bsExtra").textContent =
+      "Calculated using the entered BS calendar dates.";
+
+    result.style.display = "block";
+  }
+
+  function resetBS() {
+    [
+      "bsBirthYear",
+      "bsBirthMonth",
+      "bsBirthDay",
+      "bsCurrentYear",
+      "bsCurrentMonth",
+      "bsCurrentDay"
+    ].forEach(id => {
+      document.getElementById(id).value = "";
+    });
+
+    document.getElementById("bsResult").style.display = "none";
+    document.getElementById("bsError").style.display = "none";
+  }
+</script>
+
+</body>
+</html>
+
   </style>
 </head>
 <body>
